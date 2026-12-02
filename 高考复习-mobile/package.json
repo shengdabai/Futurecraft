@@ -41,7 +41,7 @@
   "overrides": {
     "markdown-it": "^14.3.3",
     "@expo/fingerprint": {
-      "minimatch@^10.2.2": "11.0.1"
+      "minimatch@^10.2.2": "11.0.10"
     },
     "@expo/cli": {
       "zod": "4.6.7"
